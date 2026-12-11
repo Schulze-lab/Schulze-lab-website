@@ -3,7 +3,7 @@ name: Lorelei Robinson
 image: images/robinson.jpg
 description: Student Research Assistant
 role: microbio
-group: alunni
+group: alumni
 aliases:
   - L. Robinson
 links:
